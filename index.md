@@ -37,7 +37,7 @@ presence data is sent.
 - **Implementations:**
     - ✅ **[Ruma]:** since 0.16.0 ([#2546](https://github.com/ruma/ruma/pull/2546))
     - 🚧 **[Continuwuity]**: [#2034](https://forgejo.ellis.link/continuwuation/continuwuity/pulls/2034) (open)
-    - ✅ **Client:** [Sable](https://git.sable.moe/SableClient/sable-next/commit/dc8ce50622ccdf69f9dc65637401b8edd03a2409)
+    - ✅ **[Sable]:** since 26.11.0 ([commit](https://git.sable.moe/SableClient/sable-next/commit/dc8ce50622ccdf69f9dc65637401b8edd03a2409))
 
 ### [MSC4532: Revised Social Presence][MSC4532]
 
@@ -51,7 +51,7 @@ Social Presence will have on the Matrix ecosystem.
 - **Implementations:**
     - ✅ **[Ruma]:** since 0.18.0 ([#2593](https://github.com/ruma/ruma/pull/2593))
     - 🚧 **[Continuwuity]:** [#2489](https://forgejo.ellis.link/continuwuation/continuwuity/pulls/2489) (open)
-    - ✅ **Client:** [Sable](https://git.sable.moe/SableClient/sable-next/commit/d108cbc8017e2e06b1b187bcf2fef66c7ff212f0)
+    - ✅ **[Sable]:** since 26.11.0 ([commit](https://git.sable.moe/SableClient/sable-next/commit/d108cbc8017e2e06b1b187bcf2fef66c7ff212f0))
 
 ### [MSC4559: Sliding Sync Extensions: Presence][MSC4559]
 
@@ -103,6 +103,7 @@ Last updated <span id="last-updated-ago"></span> ago (<span id="last-updated-ts"
 [Matrix]: https://matrix.org/
 [Continuwuity]: https://continuwuity.org/
 [Ruma]: https://ruma.dev/
+[Sable]: https://sable.moe/
 [#presence-v2:zirco.dev]: https://matrix.to/#/#presence-v2:zirco.dev
 [#3971]: https://github.com/matrix-org/synapse/issues/3971
 [#9339]: https://github.com/matrix-org/synapse/issues/9339
