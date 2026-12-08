@@ -36,7 +36,7 @@ presence data is sent.
 - **How you can help:** Provide review on [MSC4495] on the MSC tracker, or implement it in clients and servers
 - **Implementations:**
     - ✅ **[Ruma]:** since 0.16.0 ([#2546](https://github.com/ruma/ruma/pull/2546))
-    - 🚧 **[Continuwuity]**: [#2034](https://forgejo.ellis.link/continuwuation/continuwuity/pulls/2034) (open)
+    - ✅ **[Continuwuity]**: on main ([#2034](https://forgejo.ellis.link/continuwuation/continuwuity/pulls/2034))
     - ✅ **[Sable]:** since 26.11.0 ([commit](https://git.sable.moe/SableClient/sable-next/commit/dc8ce50622ccdf69f9dc65637401b8edd03a2409))
 
 ### [MSC4532: Revised Social Presence][MSC4532]
