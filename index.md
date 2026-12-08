@@ -32,8 +32,8 @@ which other users or rooms they want to share their presence with, rather than s
 them. Alongside our other proposals, this will both create a new privacy model for presence and overall reduce how much
 presence data is sent.
 
-- **Status:** Proposal (Community Review)
-- **How you can help:** Provide review on [MSC4495] on the MSC tracker, or implement it in clients and servers
+- **Status:** Proposal (Awaiting Spec Core Team Review)
+- **How you can help:** Test the below implementations and/or provide review on [MSC4495] on the MSC tracker!
 - **Implementations:**
     - ✅ **[Ruma]:** since 0.16.0 ([#2546](https://github.com/ruma/ruma/pull/2546))
     - ✅ **[Continuwuity]**: on main ([#2034](https://forgejo.ellis.link/continuwuation/continuwuity/pulls/2034))
